@@ -1,0 +1,7 @@
+"Test","Expected","Actual","Result"
+"Missing JWT","401/403","401","PASS"
+"Invalid JWT","401","401","PASS"
+"Employee audit access","403","403","PASS"
+"Guest statistics access","403","403","PASS"
+"Admin audit access","200","200","PASS"
+"Admin statistics access","200","200","PASS"

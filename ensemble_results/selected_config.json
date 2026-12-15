@@ -1,0 +1,6 @@
+{
+  "v2_weight": 0.05,
+  "v3_weight": 0.95,
+  "threshold": 0.21,
+  "selection": "validation only; previously inspected test sets are regression checks"
+}

@@ -1,0 +1,8 @@
+{
+    "Public Test baseline": 87.93,
+    "Public Test multilingual": 89.66,
+    "Telugu baseline": 50.0,
+    "Telugu multilingual": 95.0,
+    "Tenglish baseline": 50.0,
+    "Tenglish multilingual": 80.0
+}

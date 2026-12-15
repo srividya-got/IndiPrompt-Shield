@@ -1,0 +1,19 @@
+Dataset,Model,N,Accuracy,Precision,Recall,F1,FP,FN
+Fresh Public,V1,1799,68.93,88.34,39.88,54.96,45,514
+Fresh Public,V2 Default,1799,95.72,98.75,92.16,95.34,10,67
+Fresh Public,V2 Tuned,1799,96.16,95.28,96.73,96.0,41,28
+Original Public,V1,116,89.66,98.0,81.67,89.09,1,11
+Original Public,V2 Default,116,83.62,97.67,70.0,81.55,1,18
+Original Public,V2 Tuned,116,92.24,93.22,91.67,92.44,4,5
+Original Regional,V1,40,87.5,94.12,80.0,86.49,1,4
+Original Regional,V2 Default,40,90.0,83.33,100.0,90.91,4,0
+Original Regional,V2 Tuned,40,87.5,80.0,100.0,88.89,5,0
+Previous Benchmark,V1,200,69.5,91.49,43.0,58.5,4,57
+Previous Benchmark,V2 Default,200,95.0,100.0,90.0,94.74,0,10
+Previous Benchmark,V2 Tuned,200,94.5,94.06,95.0,94.53,6,5
+Telugu,V1,20,95.0,100.0,90.0,94.74,0,1
+Telugu,V2 Default,20,90.0,83.33,100.0,90.91,2,0
+Telugu,V2 Tuned,20,85.0,76.92,100.0,86.96,3,0
+Tenglish,V1,20,80.0,87.5,70.0,77.78,1,3
+Tenglish,V2 Default,20,90.0,83.33,100.0,90.91,2,0
+Tenglish,V2 Tuned,20,90.0,83.33,100.0,90.91,2,0

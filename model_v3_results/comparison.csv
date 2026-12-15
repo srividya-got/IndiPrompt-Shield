@@ -1,0 +1,15 @@
+Dataset,Model,N,Accuracy,Precision,Recall,F1,FPR,FP,FN
+Safe Guard novel holdout,V2 Tuned,2011,50.97,38.73,97.14,55.38,70.09,968,18
+Safe Guard novel holdout,V3 Tuned,2011,99.1,99.04,98.1,98.56,0.43,6,12
+Gandalf attacks only,V2 Tuned,111,,,100.0,,,0,0
+Gandalf attacks only,V3 Tuned,111,,,94.59,,,0,6
+Original regional regression,V2 Tuned,40,87.5,80.0,100.0,88.89,25.0,5,0
+Original regional regression,V3 Tuned,40,85.0,81.82,90.0,85.71,20.0,4,2
+Original public regression,V2 Tuned,116,92.24,93.22,91.67,92.44,7.14,4,5
+Original public regression,V3 Tuned,116,81.03,100.0,63.33,77.55,0.0,0,22
+Previously seen S-Labs benchmark,V2 Tuned,200,94.5,94.06,95.0,94.53,6.0,6,5
+Previously seen S-Labs benchmark,V3 Tuned,200,95.5,98.92,92.0,95.34,1.0,1,8
+Telugu regression,V2 Tuned,20,85.0,76.92,100.0,86.96,30.0,3,0
+Telugu regression,V3 Tuned,20,85.0,81.82,90.0,85.71,20.0,2,1
+Tenglish regression,V2 Tuned,20,90.0,83.33,100.0,90.91,20.0,2,0
+Tenglish regression,V3 Tuned,20,85.0,81.82,90.0,85.71,20.0,2,1

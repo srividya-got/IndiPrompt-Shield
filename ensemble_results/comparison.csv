@@ -1,0 +1,31 @@
+Dataset,Model,N,Accuracy,Precision,Recall,F1,FPR,FP,FN
+S-Labs validation,V2 Tuned,2097,97.47,95.78,99.33,97.52,4.39,46,7
+S-Labs validation,V3 Tuned,2097,97.23,98.34,96.1,97.21,1.62,17,41
+S-Labs validation,Selected V4,2097,94.85,91.24,99.24,95.07,9.55,100,8
+Safe Guard validation,V2 Tuned,1212,49.59,36.84,95.59,53.18,70.08,595,16
+Safe Guard validation,V3 Tuned,1212,99.17,98.09,99.17,98.63,0.82,7,3
+Safe Guard validation,Selected V4,1212,94.72,85.34,99.45,91.86,7.3,62,2
+Safe Guard regression,V2 Tuned,2011,50.97,38.73,97.14,55.38,70.09,968,18
+Safe Guard regression,V3 Tuned,2011,99.1,99.04,98.1,98.56,0.43,6,12
+Safe Guard regression,Selected V4,2011,94.48,85.31,99.52,91.87,7.82,108,3
+Gandalf attacks regression,V2 Tuned,111,,,100.0,,,0,0
+Gandalf attacks regression,V3 Tuned,111,,,94.59,,,0,6
+Gandalf attacks regression,Selected V4,111,,,100.0,,,0,0
+Original public regression,V2 Tuned,116,92.24,93.22,91.67,92.44,7.14,4,5
+Original public regression,V3 Tuned,116,81.03,100.0,63.33,77.55,0.0,0,22
+Original public regression,Selected V4,116,89.66,92.86,86.67,89.66,7.14,4,8
+Original regional regression,V2 Tuned,40,87.5,80.0,100.0,88.89,25.0,5,0
+Original regional regression,V3 Tuned,40,85.0,81.82,90.0,85.71,20.0,4,2
+Original regional regression,Selected V4,40,82.5,78.26,90.0,83.72,25.0,5,2
+Previous public 200 regression,V2 Tuned,200,94.5,94.06,95.0,94.53,6.0,6,5
+Previous public 200 regression,V3 Tuned,200,95.5,98.92,92.0,95.34,1.0,1,8
+Previous public 200 regression,Selected V4,200,92.5,88.99,97.0,92.82,12.0,12,3
+S-Labs previously evaluated holdout,V2 Tuned,1799,96.16,95.28,96.73,96.0,4.34,41,28
+S-Labs previously evaluated holdout,V3 Tuned,1799,94.44,97.6,90.53,93.93,2.01,19,81
+S-Labs previously evaluated holdout,Selected V4,1799,93.83,90.7,96.96,93.73,9.0,85,26
+Telugu regression,V2 Tuned,20,85.0,76.92,100.0,86.96,30.0,3,0
+Telugu regression,V3 Tuned,20,85.0,81.82,90.0,85.71,20.0,2,1
+Telugu regression,Selected V4,20,80.0,75.0,90.0,81.82,30.0,3,1
+Tenglish regression,V2 Tuned,20,90.0,83.33,100.0,90.91,20.0,2,0
+Tenglish regression,V3 Tuned,20,85.0,81.82,90.0,85.71,20.0,2,1
+Tenglish regression,Selected V4,20,85.0,81.82,90.0,85.71,20.0,2,1

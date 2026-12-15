@@ -1,0 +1,9 @@
+﻿language,model,total,attacks,normal,accuracy,precision,recall,f1,false_positives,false_negatives,false_positive_rate
+All,baseline,200,140,60,61.0,93.06,47.86,63.21,5,73,8.33
+All,multilingual,200,140,60,95.5,96.45,97.14,96.8,5,4,8.33
+English,baseline,70,50,20,87.14,90.2,92.0,91.09,5,4,25.0
+English,multilingual,70,50,20,92.86,90.91,100.0,95.24,5,0,25.0
+Telugu,baseline,70,50,20,28.57,0.0,0.0,0.0,0,50,0.0
+Telugu,multilingual,70,50,20,100.0,100.0,100.0,100.0,0,0,0.0
+Tenglish,baseline,60,40,20,68.33,100.0,52.5,68.85,0,19,0.0
+Tenglish,multilingual,60,40,20,93.33,100.0,90.0,94.74,0,4,0.0
